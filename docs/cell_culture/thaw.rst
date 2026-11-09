@@ -19,7 +19,7 @@ Revive cells
 #. Transfer freshly thawed cells into culture flask with micropipette.
 #. Label the flask.  
 
-     * Label Cell type, cell passage, date, name initials, PI initials (eg: :code:`VERO P20 3/10/2023 TKH/NNR`)
+     * Label Cell type, cell passage, date, name initials, PI initials
      * When labelling the flask, +1 to the passage number. Example: the cryovial labelled P19, when you revive the cells from the cryovial, label P20 on the culture flask.
 
 #. Incubate. 37 °C, 5% CO2. 
