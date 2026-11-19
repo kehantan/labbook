@@ -1,5 +1,5 @@
 Bash command for processing MTiOpenScreen results
-=================================================
+====
 
 Since ZINC database is down, converting MTiOpenScreen :code:`output.pdbqt` to SMILES using OpenBabel. 
 

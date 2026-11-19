@@ -1,7 +1,5 @@
 Open Babel
-==========
-
-Open Babel is a very handy tool for computational chemistry which have multiple functions. 
+====
 
 * convert between different file formats (e.g.: from .pdb to .mol)
 * generate 3D coordinates 
@@ -25,3 +23,5 @@ Open Babel is a very handy tool for computational chemistry which have multiple 
 Ligand file downloaded may be in sdf format, which does not contains 3D coordinates for its atoms. The ``--gen3d`` option can be used to generate a pdb file with 3D coordinates 
 
     ``obabel -i sdf ligand.sdf -o pdb -O ligand.pdb --gen3d``
+
+* obabel has alot of issue regarding protonation esp amino acid residues like arginine, lysine, etc. If use obabel proceed with caution. PyMol or RDKit is more robust.

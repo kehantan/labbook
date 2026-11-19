@@ -1,8 +1,8 @@
 RMSD multi chain protein
-========================
+====
 
 Preprocess
-----------
+----
 
 * Multichain protein may jump no matter which chain used as center (only chain A, only chain B, or use whole protein, outcome is the same). Therefore, multi step centering was used
 
@@ -19,7 +19,7 @@ Preprocess
     :code:`gmx trjconv -s md.tpr -f trajout_center_chainB.xtc -n index.ndx -o trajout_fit.xtc -fit rot+trans`
 
 Outcome 
---------
+----
 
 * Only centering to chain A. Least square fit to :code:`Backbone`, :code:`ChainA_backbone` for RMSD calculation
 

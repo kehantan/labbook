@@ -1,0 +1,25 @@
+2d representation
+=====
+
+**2DIFY**
+
+* For some reason the python script keeps complaining about the sdf file. Eventually gave up trying. 
+
+[09:31:42] SMILES Parse Error: syntax error while parsing: LIG.sdf
+[09:31:42] SMILES Parse Error: check for mistakes around position 1:
+[09:31:42] LIG.sdf
+[09:31:42] ^
+
+**PandaMap**
+
+* Good looking, but too messy, cannot control which interaction to show/hide.
+
+**PoseView** 
+
+* Best so far. Can edit interactions. 
+
+**ProLIF** 
+
+* Didnt even bother trying. The interaction is confusing, not straight forward hydrogen bond, hydrophobic, etc. Instead has more additional subcategories like Acidic, Aliphatic, etc, which I don't know what is the purpose. 
+* Can adjust residue position, thats a plus
+* Managed to get it working. Managed to group the residues into single type so it does not seperated into acidic, aliphatic, etc. Able to show only hbond. Presentation of ligand molecule is ugly

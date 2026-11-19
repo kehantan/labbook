@@ -24,4 +24,5 @@ For plaque assay on a 12 well plate:
 * Experiment on next day where cells confluency is around 90% = 200,000 cells/well 
 
 For antiviral assay on a 12 well plate: 
+
 * Experiment on next day where cells confluency is around 70% = 150,000 cells/well 
