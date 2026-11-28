@@ -23,9 +23,10 @@ propka structure
 
 #. upload :code:`pdb_clean.pdb` to propka
 #. charmmff + charmm naming scheme, retain/add chain id
+#. set pH to 7.4. HIS51 protonation is different between pH 7.0 and 7.4
 #. run  
 #. download :code:`.pqr`
 #. cp :code:`propka.pqr propka.pdb`
 #. change :code:`TER` to corresponding residue name
-#. change H 
-#. :cdoe:`pdb2gmx -f propka.pdb` 
+#. change H <- Not sure if this is still needed. Not required if use charmm36-feb2026_cgenff-5.0.ff
+#. :cdoe:`pdb2gmx -f propka.pdb` and proceed as usual 
